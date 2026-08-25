@@ -1,0 +1,51 @@
+.gitignore
+  s_1fd3e678113daf::t_936789272709ef 1-36
+.idea/.gitignore
+  s_1fd3e678113daf::t_2c2e4b740e500b 1-10
+".idea/AI Forge.iml"
+  s_1fd3e678113daf::t_35d2afe4246a25 1-8
+.idea/awsToolkit.xml
+  s_1fd3e678113daf::t_da8d6362b947b8 1-17
+.idea/modules.xml
+  s_1fd3e678113daf::t_b55b1a2340bf99 1-8
+.idea/php.xml
+  s_1fd3e678113daf::t_3b8abafbfe7cef 1-19
+.idea/vcs.xml
+  s_1fd3e678113daf::t_37b9b1c250f1b7 1-6
+.vsdlc/workspace.toml
+  s_1fd3e678113daf::t_2f61c5da5e8e98 1-32
+AGENTS.md
+  s_1fd3e678113daf::t_6196f11828a4c3 1-58
+AI-Forge-Test/.gitignore
+  s_1fd3e678113daf::t_2dcc807c3ad49c 1-36
+AI-Forge-Test/.vsdlc/workspace.toml
+  s_1fd3e678113daf::t_37a87e52e5ede9 1-31
+AI-Forge-Test/AGENTS.md
+  s_1fd3e678113daf::t_7a385478fadcbe 1-58
+AI-Forge-Test/AI-Forge-Test.code-workspace
+  s_1fd3e678113daf::t_2ae284fd7a9611 1-10
+AI-Forge-Test/CLAUDE.md
+  s_1fd3e678113daf::t_74b75be65f9780 1-58
+AI-Forge-Test/README.md
+  s_1fd3e678113daf::t_c0dbf6ce88cbaa 1-57
+CLAUDE.md
+  s_1fd3e678113daf::t_7a38a7ad3e21d9 1-58
+README.md
+  s_1fd3e678113daf::t_b9788e682fad2c 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "88647b5ef51838512bbdcd0aca10b70d7631efce",
+  "prompts": {},
+  "sessions": {
+    "s_1fd3e678113daf": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "f1d659e8-af8e-421b-b044-514b4fd8e25e",
+        "model": "unknown"
+      },
+      "human_author": "Vladimir Chairkin <vladimir.chairckin@yandex.ru>"
+    }
+  }
+}
