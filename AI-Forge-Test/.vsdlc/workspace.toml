@@ -1,0 +1,31 @@
+# vsdlc reformats this file on every install; user comments are NOT
+# preserved inside the framework-managed tables ([framework], [workspace],
+# [forge], [telemetry], [adapters]). Add custom annotations OUTSIDE these tables (e.g.
+# at the end of the file under a custom top-level table) to retain them.
+
+[framework]
+package = "@vention/sdlc"
+version = "0.2.0"
+
+[forge]
+workspace_id = "1"
+
+[telemetry]
+usage_tracking = "on"
+
+[workspace]
+name = "AI-Forge-Test"
+type = "multi-repo"
+
+  [[workspace.repos]]
+  url = "https://github.com/fojia/ia-forge-tests.git"
+
+[adapters.issue-tracker]
+base_url = "https://your-org.atlassian.net"
+project_key = "PROJ"
+type = "jira"
+
+  [adapters.issue-tracker.type_map]
+  bug = "Bug"
+  epic = "Epic"
+  userstory = "Story"
